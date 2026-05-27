@@ -55,7 +55,35 @@
         <adress>email: <a href="mailto:LeelaBB@gmail.com">LeelaBB@gmail.com</a>
             telefone: <a href="tel:(55) 99999-9999">(55) 99999-9999</a>
         </adress>
-    </section>
+        <form action="nome"> 
+
+<label for ="Nome">Nome</label>
+<input type="text" id="nome" name="nome" required>
+<br>
+<label for ="E-mail">E-mail</label>
+<input type="email" id="email" name="email" required>
+<br>
+<label for ="Telefone">Telefone</label>
+<input type="tel" id="Telefone" name="Telefone">
+<br>
+<label for="assunto">assunto:</label>
+<select name="assunto" id="assunto"
+>
+    <option value="Orçamento">Orçamento</option>
+    <option value="Dúvidas">Dúvidas</option>
+    <option value="Outros">Outros</option>
+
+    <label for="mensagem">Mensagem:</label>
+    <textarea id="mensagem" name="mensagem" cols="20" rows="5"></textarea> <br>
+
+    <input type="checkbox" id="inscricao" name="inscricao" required>
+    <label for="inscricao">Desejo receber novidades e atualizações por e-mail.</label>
+    <br>
+    <input type="submit" value="Enviar">
+</form>
+ 
+</section>
+
 </footer>
 
 </body>
