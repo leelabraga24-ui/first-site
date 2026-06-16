@@ -1,0 +1,85 @@
+/* Style.css */
+.header{
+    grid-column: 1 / -1;
+    background-color: rgb(255, 255, 132);
+    position: sticky;
+    position: -webkit-sticky;
+    top: 0;
+    border: 2px solid black;
+    padding: 10px;
+}
+
+body{
+    padding: 20px;
+    font-family: helvetica;
+}
+.imagem-flutuante
+{  width: 300px;
+    height: auto;
+    justify-self: end;   /* Substitui o float: right e joga a imagem para a direita */
+    align-self: center;  /* Opcional: centraliza verticalmente na linha */
+margin-left: 20px;
+margin-bottom: 10px;}
+.subtitulo{font-family: Playfair Display;
+       font-size: 30px;
+    font-size: 3rem;
+  font-weight: bold;
+  /* 1. Define o degradê como plano de fundo */
+  background-image: linear-gradient(45deg, #a658ff, rgb(250, 250, 71));
+   background-size: 200% 200%;
+  
+  /* 2. Recorta o fundo no formato do texto */
+  -webkit-background-clip: text;
+  background-clip: text;
+  
+  /* 3. Deixa a fonte original transparente para revelar o degradê */
+  -webkit-text-fill-color: transparent;
+  /* Standard property fallback */
+  color: transparent;
+  clear: both;}
+
+  /* 1. O CONTÊINER PAI (Garante as 3 colunas lado a lado) */
+.container {
+    display: grid;
+    /* Altera a estrutura para: Esquerda fixa, Centro flexível, Direita fixa */
+    grid-template-columns: 200px 1fr 200px;
+    gap: 30px; /* Dá um espaço saudável entre as colunas */
+    align-items: start; /* Impede que o conteúdo estique quebrando o layout */
+    max-width: 1200px; /* Evita que o site fique excessivamente largo em telas grandes */
+    margin: 0 auto; /* Centraliza o site inteiro na tela */
+    padding: 20px;
+}
+
+/* 2. CORREÇÃO DA IMAGEM PEQUENA COM FLOAT RIGHT */
+/* Para o float funcionar sem quebrar o Grid, a imagem deve estar DENTRO da coluna central */
+.conteudo-principal img {
+    float: right; /* Flutua para a direita dentro do texto */
+    width: 150px; /* Controla o tamanho pequeno dela */
+    height: auto;
+    margin-left: 20px; /* Cria um espaçamento para o texto não colar na imagem */
+    margin-bottom: 15px; /* Cria espaçamento na parte de baixo */
+      background-color: rgb(220, 132, 255);
+}
+
+/* Opcional: Garante que os títulos fiquem limpos em relação ao float */
+.conteudo-principal h1, .conteudo-principal h2 {
+    background-color: rgb(220, 132, 255);
+    padding: 10px;
+}
+.conteudo-principal h2 {
+    clear: both;
+}
+
+.subheader{
+    grid-column: 1 / -1;
+    background-color: rgb(255, 255, 132);
+    border: 2px solid black;
+    padding: 10px;
+}
+
+.footer{
+    grid-column: 1 / -1;
+    background-color: rgb(255, 255, 132);
+    border: 2px solid black;
+    padding: 10px;
+}
